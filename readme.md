@@ -6,9 +6,10 @@
 
 ## Просмотр
 
-👀 telegram: @nortelocobot
+👀 telegram: @nortelocobot  
+⚓ docker hub: [ссылка](https://hub.docker.com/r/norteloco/norteloco-telegram-bot)
 
 ## TODO
 
-- Docker Image
+- ✔️Docker Image
 - Reply/Inline keyboard
