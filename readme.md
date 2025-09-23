@@ -1,15 +1,18 @@
 # norteloco-telegram-bot
 
-## Описание
+## Description
 
-Мой небольшой проект по организации вспомогательного Telegram-бота. 
+A project to organize a Telegram assistant bot 🤖.
 
-## Просмотр
+## Where to watch?
 
 👀 telegram: @nortelocobot  
 ⚓ docker hub: [ссылка](https://hub.docker.com/r/norteloco/norteloco-telegram-bot)
 
-## TODO
+## TO DO
 
-- ✔️Docker Image
-- Reply/Inline keyboard
+- ✔️ Docker Image (22.09.25)
+- ✔️ Reply keyboard (23.09.25)
+- GitHub Pages link
+- Projects list
+- More functionality

@@ -18,7 +18,12 @@ LOG_LEVEL = getenv("LOG_LEVEL")
 
 
 async def main():
-    bot = Bot(token=TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
+    bot = Bot(
+        token=TOKEN,
+        default=DefaultBotProperties(
+            parse_mode=ParseMode.HTML, link_preview_is_disabled=True
+        ),
+    )
     dp = Dispatcher()
     dp.include_router(router)
     await dp.start_polling(bot)
