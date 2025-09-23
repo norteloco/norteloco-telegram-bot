@@ -1,0 +1,6 @@
+services:
+  norteloco-bot:
+    image: norteloco/norteloco-telegram-bot:latest
+    restart: unless-stopped
+    env_file:
+      - path: ./.env
